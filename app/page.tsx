@@ -13,8 +13,8 @@ export default function Home() {
     <main className="home-page">
       <section className="hero home-hero">
         <div className="home-hero-copy">
-          <p className="home-eyebrow">LOCAL TUTORING · WINDSOR & ESSEX COUNTY</p>
-          <h1>WE Learn. Local tutors. Stronger futures.</h1>
+          <p className="home-eyebrow">LOCAL TUTORING · TUTORAT BILINGUE · WINDSOR & ESSEX COUNTY</p>
+          <h1>Sun Parlour Learning. Local tutoring, stronger futures.</h1>
           <p className="home-lead">Find the right tutor. Build confidence. Discover tutoring in math, French, English, science and more. Compare local tutors, ask questions, and choose a session that works for you. Already have a tutor? Rebook directly from your dashboard.</p>
           <div className="home-hero-actions">
             <Link className="button" href="/tutors">Find a tutor</Link>
@@ -24,7 +24,7 @@ export default function Home() {
           <p className="home-small-note">Browsing tutor profiles and sending inquiries is free.</p>
         </div>
         <div className="home-hero-side" aria-label="How tutoring works">
-          <Image src="/WE%20Learn%20Logo-%20Version%202.png" alt="WE Learn logo featuring Windsor–Essex, the Gordie Howe bridge and an open book" width={260} height={260} className="home-brand-logo" priority />
+          <Image src="/sun-parlour-learning-mark.svg" alt="Sun Parlour Learning logo: a rising sun over an open book" width={180} height={180} className="home-brand-logo" priority />
           <div className="home-highlight"><span>1</span><div><strong>Find your match</strong><small>Search by subject, grade and budget</small></div></div>
           <div className="home-highlight"><span>2</span><div><strong>Connect directly</strong><small>Discuss goals and scheduling</small></div></div>
           <div className="home-highlight"><span>3</span><div><strong>Book with confidence</strong><small>Pay securely after agreeing on a time</small></div></div>

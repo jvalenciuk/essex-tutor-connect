@@ -151,7 +151,7 @@ export default async function TutorOnboarding() {
 
       <p className="muted">
         Complete these steps to prepare your
-        WE Learn account.
+        Sun Parlour Learning account.
       </p>
 
       <section className="card">
@@ -330,7 +330,7 @@ export default async function TutorOnboarding() {
           />
 
           <p className="muted">
-            WE Learn charges a
+            Sun Parlour Learning charges a
             15% platform commission on bookings.
             Stripe processing fees may also apply.
           </p>
@@ -347,7 +347,7 @@ export default async function TutorOnboarding() {
           Once your profile is approved and
           Stripe onboarding is complete,
           parents can contact you through
-          WE Learn.
+          Sun Parlour Learning.
         </p>
 
         <p>

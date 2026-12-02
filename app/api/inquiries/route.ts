@@ -11,8 +11,8 @@ try {
   if(key&&from&&recipient){
     const base=preview?'https://we-learn-stripe-preview.vercel.app':(process.env.APP_URL||process.env.NEXTAUTH_URL||'');
     const link=base?new URL('/dashboard#conversations',base).toString():'';
-    const textBody='A new tutoring inquiry has arrived.\\nSubject: '+data.subject+'\\nStudent grade: '+data.grade+'\\n\\nSign in to WE Learn to read and respond: '+link+(preview?'\\nPreview only. Intended tutor: '+(tutorUser?.email||'unknown'):'');
-    const response=await fetch('https://api.resend.com/emails',{method:'POST',headers:{Authorization:'Bearer '+key,'Content-Type':'application/json'},body:JSON.stringify({from,to:[recipient],subject:'WE Learn: New tutoring inquiry',text:textBody}),cache:'no-store'});
+    const textBody='A new tutoring inquiry has arrived.\\nSubject: '+data.subject+'\\nStudent grade: '+data.grade+'\\n\\nSign in to Sun Parlour Learning to read and respond: '+link+(preview?'\\nPreview only. Intended tutor: '+(tutorUser?.email||'unknown'):'');
+    const response=await fetch('https://api.resend.com/emails',{method:'POST',headers:{Authorization:'Bearer '+key,'Content-Type':'application/json'},body:JSON.stringify({from,to:[recipient],subject:'Sun Parlour Learning: New tutoring inquiry',text:textBody}),cache:'no-store'});
     if(!response.ok)console.error('Inquiry email notification failed',response.status);
   }else console.warn('Inquiry email notification not configured');
 }catch(error){console.error('Inquiry email notification error',error);}

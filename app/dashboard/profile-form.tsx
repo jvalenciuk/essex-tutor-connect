@@ -355,7 +355,7 @@ export default function DashboardForm({
         </label>
 
         <p className="muted">
-          Essex Tutor Connect retains a 15%
+          Sun Parlour Learning retains a 15%
           platform commission on paid sessions.
           Stripe processing fees may also apply.
         </p>

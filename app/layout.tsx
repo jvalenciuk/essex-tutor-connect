@@ -6,8 +6,8 @@ import Providers from './providers';
 import AuthNavigation from './auth-navigation';
 
 export const metadata = {
-  title: { default: 'WE Learn | Windsor–Essex Tutoring', template: '%s | WE Learn' },
-  description: 'WE Learn connects families with local tutors across Windsor and Essex County. Find, book and learn with confidence.',
+  title: { default: 'Sun Parlour Learning | Tutoring in Windsor–Essex', template: '%s | Sun Parlour Learning' },
+  description: 'Sun Parlour Learning connects families with local, bilingual tutors across Windsor and Essex County. Find, book and learn with confidence.',
 };
 
 export default function Layout({
@@ -21,8 +21,8 @@ export default function Layout({
         <Providers>
           <header>
             <a href="/" className="brand">
-              <Image src="/WE%20Learn%20Logo-%20Version%202.png" alt="WE Learn" width={74} height={74} className="brand-logo" priority />
-              <span>WE Learn</span>
+              <Image src="/sun-parlour-learning-mark.svg" alt="" width={74} height={74} className="brand-logo" priority />
+              <span className="brand-text"><span>Sun Parlour Learning</span><small className="brand-tagline">Local tutoring · Tutorat bilingue</small></span>
             </a>
 
             <nav>
@@ -33,7 +33,7 @@ export default function Layout({
           {children}
 
           <footer>
-            WE Learn · Windsor & Essex County
+            Sun Parlour Learning · Windsor & Essex County
           </footer>
         </Providers>
       </body>

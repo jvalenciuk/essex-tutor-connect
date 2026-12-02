@@ -64,7 +64,7 @@ function LoginForm() {
         <button disabled={busy} type="submit" className="signup-submit">{busy ? 'Signing in...' : 'Sign in'}</button>
         <p className="signup-signin"><Link href="/resend-verification">Need another verification link?</Link></p>
         <p className="signup-signin"><Link href="/forgot-password">Forgot your password?</Link></p>
-        <p className="signup-signin">New to WE Learn? <Link href="/register">Create an account</Link></p>
+        <p className="signup-signin">New to Sun Parlour Learning? <Link href="/register">Create an account</Link></p>
       </form>
     </main>
   );

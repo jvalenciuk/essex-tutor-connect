@@ -122,7 +122,7 @@ export async function POST(req: Request) {
         method: 'POST',
         headers: { Authorization: 'Bearer ' + key, 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          from, to: [to], subject: 'WE Learn: New tutoring message',
+          from, to: [to], subject: 'Sun Parlour Learning: New tutoring message',
           text: 'You have received a new tutoring message. Sign in to read and reply: ' + link + (preview ? '\\nPreview test. Intended recipient: ' + (recipient?.email || 'unknown') : ''),
         }),
         cache: 'no-store',

@@ -1,5 +1,5 @@
 
-/* WE Learn — Windsor & Essex County
+/* Sun Parlour Learning — Windsor & Essex County
    Navy and maize identity */
 
 :root {
@@ -472,13 +472,13 @@ footer {
 .signup-signin a { font-weight:800; text-decoration:underline; }
 @media(max-width:560px) { .signup-role-grid { grid-template-columns:1fr; } }
 
-/* WE Learn regional logo */
+/* Sun Parlour Learning regional logo */
 header .brand { display:inline-flex; align-items:center; gap:12px; white-space:nowrap; }
-.brand-logo { width:74px; height:74px; object-fit:contain; background:#fff; border-radius:12px; border:2px solid var(--maize); }
-.home-brand-logo { display:block; width:min(260px,100%); height:auto; margin:0 auto 6px; border:3px solid var(--maize); border-radius:18px; background:#fff; }
-@media(max-width:600px) { .brand-logo { width:58px; height:58px; } header .brand { font-size:20px; } .home-brand-logo { width:min(210px,82%); } }
+.brand-logo { width:74px; height:74px; object-fit:contain; border-radius:12px; }
+.home-brand-logo { display:block; width:min(180px,100%); height:auto; margin:0 auto 6px; border-radius:33px; }
+@media(max-width:600px) { .brand-logo { width:58px; height:58px; } header .brand { font-size:20px; } .home-brand-logo { width:min(150px,60%); } }
 
-/* Responsive WE Learn branding and booking actions */
+/* Responsive Sun Parlour Learning branding and booking actions */
 .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
 .brand-logo { object-fit: contain; width: 56px; height: 56px; border-radius: 10px; }
 .home-hero-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
@@ -495,3 +495,14 @@ header .brand { display:inline-flex; align-items:center; gap:12px; white-space:n
   .home-hero-actions > a { flex: 1 1 140px; text-align: center; }
   main { padding: 22px 14px; }
 }
+
+/* Sun Parlour Learning: keep the longer name from crowding the navigation on small phones */
+@media (max-width: 420px) {
+  header .brand { font-size: 16px; gap: 8px; }
+  .brand-logo { width: 40px; height: 40px; }
+}
+
+/* Brand name with bilingual tagline */
+.brand-text { display:flex; flex-direction:column; line-height:1.15; }
+.brand-tagline { font-size:12px; font-weight:600; color:var(--white); opacity:.85; letter-spacing:.02em; }
+@media (max-width: 720px) { .brand-tagline { display:none; } }

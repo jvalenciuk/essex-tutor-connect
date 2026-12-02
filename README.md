@@ -1,7 +1,7 @@
 
-# Essex Tutor Connect
+# Sun Parlour Learning
 
-Essex Tutor Connect is an online tutoring marketplace serving Windsor and Essex County, Ontario.
+Sun Parlour Learning is an online tutoring marketplace serving Windsor and Essex County, Ontario.
 
 ## Features
 

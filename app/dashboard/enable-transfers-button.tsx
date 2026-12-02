@@ -29,7 +29,7 @@ export default function EnableTransfersButton() {
         {loading ? 'Checking Stripe…' : 'Enable transfers'}
       </button>
       <p className="muted" style={{ marginTop: 8 }}>
-        Requests permission for WE Learn to transfer tutor earnings. This does not start identity verification or charge a card.
+        Requests permission for Sun Parlour Learning to transfer tutor earnings. This does not start identity verification or charge a card.
       </p>
       {message && <p role="status" style={{ overflowWrap: 'anywhere', color: success ? 'inherit' : '#a12b2b' }}>{message}</p>}
     </div>

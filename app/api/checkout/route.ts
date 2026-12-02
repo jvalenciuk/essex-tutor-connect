@@ -331,7 +331,7 @@ export async function POST(req: Request) {
   );
   form.set('line_items[0][quantity]', '1');
 
-  // Destination charge: WE Learn is the merchant of record for Stripe fees.
+  // Destination charge: Sun Parlour Learning is the merchant of record for Stripe fees.
   // The tutor receives 85% before any separate adjustments.
   form.set('payment_intent_data[transfer_data][destination]', accountId);
   form.set(

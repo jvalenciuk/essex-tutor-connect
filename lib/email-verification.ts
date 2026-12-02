@@ -32,6 +32,6 @@ export async function sendVerificationEmail(user: { id: string; email: string; p
   if (!config) throw new Error('Verification email is not configured');
   const url = new URL('/verify-email', config.origin);
   url.searchParams.set('token', makeEmailVerificationToken(user.id, user.email, user.passwordHash));
-  await sendAccountEmail(config, user.email, 'WE Learn: verify your email',
+  await sendAccountEmail(config, user.email, 'Sun Parlour Learning: verify your email',
     'Verify your email within 24 hours:\n' + url.toString());
 }

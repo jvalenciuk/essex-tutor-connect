@@ -2,10 +2,10 @@
 export default function HowItWorks() {
   return (
     <main style={{ maxWidth: 900, margin: '0 auto' }}>
-      <h1>How WE Learn Works</h1>
+      <h1>How Sun Parlour Learning Works</h1>
 
       <p>
-        WE Learn helps parents, guardians,
+        Sun Parlour Learning helps parents, guardians,
         adult learners, and tutors connect across
         Windsor and Essex County.
       </p>
@@ -71,7 +71,7 @@ export default function HowItWorks() {
         </ol>
 
         <p>
-          WE Learn retains a 15% platform
+          Sun Parlour Learning retains a 15% platform
           commission on paid tutoring sessions.
           Stripe processing fees may also apply.
         </p>

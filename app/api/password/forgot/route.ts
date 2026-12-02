@@ -36,7 +36,7 @@ export async function POST(req: Request) {
   try {
     const link = new URL('/reset-password', config.origin);
     link.searchParams.set('token', makeResetToken(user.id, user.passwordHash));
-    await sendAccountEmail(config, email, 'WE Learn password reset',
+    await sendAccountEmail(config, email, 'Sun Parlour Learning password reset',
       'This link expires in 30 minutes and becomes invalid after a password change.\n\n' + link.toString());
   } catch (error) {
     console.error('Password reset email delivery failed', error);
