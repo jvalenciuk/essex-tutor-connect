@@ -21,7 +21,7 @@ export default function Layout({
         <Providers>
           <header>
             <a href="/" className="brand">
-              <Image src="/sun-parlour-learning-mark.svg" alt="" width={74} height={74} className="brand-logo" priority />
+              <Image src="/sun-parlour-learning-logo.webp" alt="" width={88} height={74} className="brand-logo" priority />
               <span className="brand-text"><span>Sun Parlour Learning</span><small className="brand-tagline">Local tutoring · Tutorat bilingue</small></span>
             </a>
 

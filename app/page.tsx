@@ -24,7 +24,7 @@ export default function Home() {
           <p className="home-small-note">Browsing tutor profiles and sending inquiries is free.</p>
         </div>
         <div className="home-hero-side" aria-label="How tutoring works">
-          <Image src="/sun-parlour-learning-mark.svg" alt="Sun Parlour Learning logo: a rising sun over an open book" width={180} height={180} className="home-brand-logo" priority />
+          <Image src="/sun-parlour-learning-logo.webp" alt="Sun Parlour Learning logo featuring the Windsor–Essex riverfront, the Gordie Howe bridge and an open book" width={300} height={251} className="home-brand-logo" priority />
           <div className="home-highlight"><span>1</span><div><strong>Find your match</strong><small>Search by subject, grade and budget</small></div></div>
           <div className="home-highlight"><span>2</span><div><strong>Connect directly</strong><small>Discuss goals and scheduling</small></div></div>
           <div className="home-highlight"><span>3</span><div><strong>Book with confidence</strong><small>Pay securely after agreeing on a time</small></div></div>
